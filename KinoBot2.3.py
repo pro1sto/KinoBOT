@@ -23,9 +23,9 @@ TOKEN = os.getenv("BOT_TOKEN", "").strip()
 ADMIN_ID = int(os.getenv("ADMIN_ID", "994444870"))
 CHANNEL_ID = os.getenv("CHANNEL_ID", "").strip()  # канал для публикации постов
 SUBSCRIPTION_CHANNEL_ID = os.getenv("SUBSCRIPTION_CHANNEL_ID", "-1004331132151").strip() # Сюда ID
-SUBSCRIPTION_CHANNEL_URL = os.getenv("SUBSCRIPTION_CHANNEL_URL", "https://t.me/+cV2zMxrkPIxiOTZj").strip() #Сюда URL
+SUBSCRIPTION_CHANNEL_URL = os.getenv("SUBSCRIPTION_CHANNEL_URL", "https://t.me/+mUCdcywPoXljMjcy").strip() #Сюда URL
 # Дополнительные боты для продвижения: "Название|https://t.me/bot1;Название 2|https://t.me/bot2"
-PROMO_BOTS_RAW = os.getenv("PROMO_BOTS", "Бот загрузчик|https://t.me/SaveInstTTbot").strip()
+PROMO_BOTS_RAW = os.getenv("PROMO_BOTS", "ПОДПИСАТЬСЯ|https://t.me/SaveInstTTbot").strip()
 DB_PATH = os.getenv("DB_PATH", "kinobot.db")
 LEGACY_IDS_FILE = os.getenv("LEGACY_IDS_FILE", "legacy_user_ids.txt")
 
@@ -58,7 +58,7 @@ def get_promo_bots():
 def subscription_keyboard():
     rows = []
     if SUBSCRIPTION_CHANNEL_URL:
-        rows.append([InlineKeyboardButton(text="📢 Подписаться на канал", url=SUBSCRIPTION_CHANNEL_URL)])
+        rows.append([InlineKeyboardButton(text="ПОДПИСАТЬСЯ", url=SUBSCRIPTION_CHANNEL_URL)])
     # Это обычные ссылки на запуск других ботов. Их запуск не проверяется.
     for label, url in get_promo_bots():
         rows.append([InlineKeyboardButton(text=label, url=url)])
