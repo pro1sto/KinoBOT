@@ -26,7 +26,7 @@ CHANNEL_ID = os.getenv("CHANNEL_ID", "").strip()  # канал для публи
 SUBSCRIPTION_CHANNEL_ID = os.getenv("SUBSCRIPTION_CHANNEL_ID", "-1002447977734").strip() # Сюда ID
 SUBSCRIPTION_CHANNEL_URL = os.getenv("SUBSCRIPTION_CHANNEL_URL", "https://t.me/+tFSk66MIr9VmMmIy").strip() #Сюда URL
 # Дополнительные боты для продвижения: "Название|https://t.me/bot1;Название 2|https://t.me/bot2"
-PROMO_BOTS_RAW = os.getenv("PROMO_BOTS", "Бот загрузчик|https://t.me/SaveInstTTbot").strip()
+PROMO_BOTS_RAW = os.getenv("PROMO_BOTS", "ПОДПИСАТЬСЯ|https://t.me/SaveInstTTbot").strip()
 # Всегда используем базу рядом со скриптом, если DB_PATH не задан абсолютным путём.
 # Это защищает от случайного создания пустой kinobot.db в другой рабочей папке BotHost.
 BASE_DIR = Path(__file__).resolve().parent
@@ -64,7 +64,7 @@ def get_promo_bots():
 def subscription_keyboard():
     rows = []
     if SUBSCRIPTION_CHANNEL_URL:
-        rows.append([InlineKeyboardButton(text="📢 Подписаться на канал", url=SUBSCRIPTION_CHANNEL_URL)])
+        rows.append([InlineKeyboardButton(text="ПОДПИСАТЬСЯ", url=SUBSCRIPTION_CHANNEL_URL)])
     # Это обычные ссылки на запуск других ботов. Их запуск не проверяется.
     for label, url in get_promo_bots():
         rows.append([InlineKeyboardButton(text=label, url=url)])
