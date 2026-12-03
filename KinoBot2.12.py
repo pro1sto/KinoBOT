@@ -26,8 +26,7 @@ ADMIN_ID = 994444870
 
 # Channels where users must be subscribed.
 CHANNELS = [
-    ("📢 Канал 1", "https://t.me/+vkpdBtTaBiViNDEy", "-1004331132151"),
-    ("📢 Канал 2", "https://t.me/+hLg8H8YxhrdlYWFi", "-1002447977734"),
+    ("📢 Канал 1", "https://t.me/+ErUQoelD-vZlNjEy", "-1004331132151"),
 ]
 
 # These are promotional links, not subscription checks.
