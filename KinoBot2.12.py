@@ -22,7 +22,7 @@ from aiogram.exceptions import (
 # ============================================================
 
 TOKEN = os.getenv("BOT_TOKEN")
-ADMIN_ID = 994444870
+ADMIN_ID = 1045035429
 
 # Channels where users must be subscribed.
 CHANNELS = [
