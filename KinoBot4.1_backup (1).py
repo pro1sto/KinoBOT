@@ -603,7 +603,7 @@ async def check_subscription_callback(callback: types.CallbackQuery):
             await send_movie_card(callback.message, movie_id)
         else:
             await callback.message.answer(
-                "🎬 Подписка подтверждена! Перейди по ссылке на нужный фильм из нашего канала."
+                "🎬 Подписка подтверждена! Введи цифровой код фильма из TikTok или Instagram"
             )
     else:
         await callback.answer(
